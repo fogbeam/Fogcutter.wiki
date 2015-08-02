@@ -1,10 +1,10 @@
-#summary Development Process
+# Development Process
 
-= Introduction =
+## Introduction
 
 Information on the Fogcutter development process.  Naming conventions, coding standards, source code management, etc.
 
-= Process = 
+## Process
 
 At this early stage of development, a very lightweight process is in place.  At a high level, it's basically this:
 
@@ -19,7 +19,7 @@ At a more detailed level, we are employing an Agile approach to formalize things
 As always, the bug database and iteration planning tool will be available to everyone, and major decisions will be discussed in public on the mailing list.  
 
 
-= Release Versioning =
+## Release Versioning
 
 In the leadup to a 1.0 release, we're using a scheme based on the idea of a "Technology Preview Release" or TPR.  TPRs will be tagged/branched as necessary, and binary downloads may or may not be made available.  A TPR is, in essence, a "pre alpha" release.  TPRs may include code that has been lightly (if that) tested, that has major architectural flaws, and for which major API changes may occur from release to release.   Once enough TPRs have been released, deployed, experimented with, and the code is deemed suitable, a more formalized system of release versioning will be implemented, follow the standard "Alpha," Beta," "Release Candidate," "GA" scheme.
 

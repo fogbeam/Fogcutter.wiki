@@ -6,9 +6,9 @@ Fogcutter projects are under extremely active development.  [Neddick](http://fog
 
 ## Demo Status
 
-Neddick: an active demo / technology preview is available online at [http://demo.fogbeam.org:8080/neddick](http://demo.fogbeam.org:8080/neddick)
-
 Quoddy: an active demo / technology preview is available online at [http://demo.fogbeam.org:8080/quoddy](http://demo.fogbeam.org:8080/quoddy)
+
+Neddick: an active demo / technology preview is available online at [http://demo.fogbeam.org:8080/neddick](http://demo.fogbeam.org:8080/neddick)
 
 Heceta: TBD
 
@@ -16,6 +16,6 @@ Heceta: TBD
 
 Detailed roadmaps on a per project basis:
 
-  * [Neddick Roadmap](https://github.com/fogbeam/Neddick/wiki/Roadmap/)
   * [Quoddy Roadmap](https://github.com/fogbeam/Quoddy/wiki/Roadmap/)
+  * [Neddick Roadmap](https://github.com/fogbeam/Neddick/wiki/Roadmap/)
   * [Heceta Roadmap](https://github.com/fogbeam/Heceta/wiki/Roadmap/)

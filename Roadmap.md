@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Fogcutter projects are under extremely active development.  [Neddick](http://fogbeam.github.io/Neddick) and [Quoddy](http://fogbeam.github.io/Quoddy) are receiving the bulk of the focus right now.  [Heceta](http://fogbeam.github.io/Heceta) is still also evolving rapidly.
+Fogcutter projects are under extremely active development.  [Neddick](http://fogbeam.github.io/Neddick) and [Quoddy](http://fogbeam.github.io/Quoddy) are receiving the bulk of the focus right now.  [Heceta](http://fogbeam.github.io/Heceta) is also evolving rapidly.
 
 ## Demo Status
 
